@@ -6,6 +6,8 @@ version numbers follow [Semantic Versioning](https://semver.org/).
 
 ## Unreleased
 
+## 0.2.0 — 2026-11-29
+
 ### Changed
 
 - Requires action0-client 0.2.0 (was 0.1.0), capped below 0.3: a minor
