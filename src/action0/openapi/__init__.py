@@ -53,7 +53,7 @@ from .loader import load_schema
 from .parse import parse_api
 from .resolve import RefResolver
 
-__version__: str = "0.1.2"
+__version__: str = "0.2.0"
 
 __all__ = [
     "Api",
