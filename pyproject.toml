@@ -9,8 +9,10 @@ readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.11"
+# capped below the next minor: a minor release of a 0.x package may
+# change behaviour (as action0-client 0.2.0 did)
 dependencies = [
-    "action0-client>=0.1.0",
+    "action0-client>=0.2.0,<0.3",
 ]
 keywords = ["openapi", "swagger", "codegen", "generator", "http", "client", "api", "typed"]
 classifiers = [
