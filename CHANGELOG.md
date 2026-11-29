@@ -6,6 +6,17 @@ version numbers follow [Semantic Versioning](https://semver.org/).
 
 ## Unreleased
 
+### Changed
+
+- Requires action0-client 0.2.0 (was 0.1.0), capped below 0.3: a minor
+  release of a 0.x package may change behaviour. The generator's output
+  does not change with it. What changes for a generated client running
+  on action0-client 0.2.0 is listed in the
+  [action0-client changelog](https://github.com/LaughInJar/action0-client/blob/main/CHANGELOG.md);
+  most visibly, a path parameter value fills exactly one path segment:
+  a `/` in it is sent as `%2F`, and an empty value, `.` and `..` are
+  refused.
+
 ### Fixed
 
 - Parameters and body properties named like a method or class attribute

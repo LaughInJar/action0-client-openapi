@@ -1,5 +1,6 @@
 import unittest
 
+from action0.client import reserved_field_names
 from action0.openapi.names import RESERVED_OPERATION_FIELDS
 from action0.openapi.names import NameRegistry
 from action0.openapi.names import class_name
@@ -145,15 +146,9 @@ class FieldNameTestCase(unittest.TestCase):
         """
         Test that the list has not fallen behind action0-client: every
         name its operation classes refuse as a field name is escaped
-        here. (action0-client publishes its list since 0.2.0; with an
-        older one installed there is nothing to compare with.)
+        here.
         """
-        import action0.client
-
-        reserved_by_client = getattr(action0.client, "reserved_field_names", None)
-        if reserved_by_client is None:
-            self.skipTest("the installed action0-client does not publish its reserved names")
-        self.assertEqual(reserved_by_client() - RESERVED_OPERATION_FIELDS, frozenset())
+        self.assertEqual(reserved_field_names() - RESERVED_OPERATION_FIELDS, frozenset())
 
     def test_specifiers_are_reserved_for_operations(self) -> None:
         """
